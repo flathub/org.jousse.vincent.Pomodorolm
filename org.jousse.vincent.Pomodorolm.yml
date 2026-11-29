@@ -28,8 +28,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/vjousse/concentre.git
-        tag: app-v0.10.1
-        commit: 2b2ac94ce00c4e7ee1a6e558656f7203aa5c107f
+        tag: app-v1.0.0
+        commit: e8314817d5f02ff8b80dae2c54716146c8d474cb
       # flatpak-node-generator npm -o flatpak/node-sources.json package-lock.json
       - node-sources.json
 
