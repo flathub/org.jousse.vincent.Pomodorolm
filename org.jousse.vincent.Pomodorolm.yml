@@ -28,8 +28,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/vjousse/concentre.git
-        tag: app-v1.0.0
-        commit: e8314817d5f02ff8b80dae2c54716146c8d474cb
+        tag: app-v1.0.1
+        commit: e901a2159ab5d754b516d8f661c6756e50533ccd
       # flatpak-node-generator npm -o flatpak/node-sources.json package-lock.json
       - node-sources.json
 
@@ -45,6 +45,10 @@ modules:
 
       - type: patch
         path: shelm-gnu-find-compat.patch
+
+      # shelm only knows about Elm 0.19.0 and 0.19.1
+      - type: patch
+        path: shelm-elm-0.19.3.patch
 
     build-options:
       env:
